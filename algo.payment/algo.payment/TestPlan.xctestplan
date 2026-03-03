@@ -1,0 +1,26 @@
+{
+  "configurations" : [
+    {
+      "id" : "A78FAB81-647B-405C-BB72-B258CCDEBD2D",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "addressSanitizer" : {
+      "enabled" : true
+    },
+    "mallocScribbleEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:algo.payment.xcodeproj",
+      "identifier" : "5B0D259D2F33998F009D1BED",
+      "name" : "algo.payment"
+    }
+  },
+  "testTargets" : [
+
+  ],
+  "version" : 1
+}

@@ -9,6 +9,7 @@
 /* Begin PBXFileReference section */
 		5B0D259E2F33998F009D1BED /* algo.payment.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = algo.payment.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		5B0D25A12F33998F009D1BED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5B0D25A82F339AEC009D1BED /* TestPlan.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = TestPlan.xctestplan; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -42,6 +43,7 @@
 			isa = PBXGroup;
 			children = (
 				5B0D25A12F33998F009D1BED /* Info.plist */,
+				5B0D25A82F339AEC009D1BED /* TestPlan.xctestplan */,
 			);
 			path = algo.payment;
 			sourceTree = "<group>";
